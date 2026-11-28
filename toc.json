@@ -370,13 +370,20 @@
       "angle": "Inbound pipeline, storage, and search at scale",
       "sent_at": "2026-11-25",
       "email_number": 53
+    },
+    {
+      "topic": "Dropbox / File Sync",
+      "tier": 2,
+      "angle": "Chunked upload, delta sync, conflict resolution",
+      "sent_at": "2026-11-28",
+      "email_number": 54
     }
   ],
   "stats": {
-    "total_sent": 53,
+    "total_sent": 54,
     "tier_counts": {
       "1": 28,
-      "2": 25,
+      "2": 26,
       "3": 0,
       "4": 0
     }
