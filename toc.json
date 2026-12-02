@@ -377,13 +377,20 @@
       "angle": "Chunked upload, delta sync, conflict resolution",
       "sent_at": "2026-11-28",
       "email_number": 54
+    },
+    {
+      "topic": "Discord",
+      "tier": 2,
+      "angle": "Real-time messaging at massive guild scale",
+      "sent_at": "2026-12-02",
+      "email_number": 55
     }
   ],
   "stats": {
-    "total_sent": 54,
+    "total_sent": 55,
     "tier_counts": {
       "1": 28,
-      "2": 26,
+      "2": 27,
       "3": 0,
       "4": 0
     }
