@@ -384,13 +384,20 @@
       "angle": "Real-time messaging at massive guild scale",
       "sent_at": "2026-12-02",
       "email_number": 55
+    },
+    {
+      "topic": "TikTok",
+      "tier": 2,
+      "angle": "Video ingestion, storage, and feed ranking",
+      "sent_at": "2026-12-04",
+      "email_number": 56
     }
   ],
   "stats": {
-    "total_sent": 55,
+    "total_sent": 56,
     "tier_counts": {
       "1": 28,
-      "2": 27,
+      "2": 28,
       "3": 0,
       "4": 0
     }
