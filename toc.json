@@ -398,13 +398,20 @@
       "angle": "Key exchange, message storage, and delivery guarantees",
       "sent_at": "2026-12-07",
       "email_number": 57
+    },
+    {
+      "topic": "Container Orchestration (Kubernetes)",
+      "tier": 2,
+      "angle": "Scheduling, scaling, and self-healing at scale",
+      "sent_at": "2026-12-11",
+      "email_number": 58
     }
   ],
   "stats": {
-    "total_sent": 57,
+    "total_sent": 58,
     "tier_counts": {
       "1": 28,
-      "2": 29,
+      "2": 30,
       "3": 0,
       "4": 0
     }
