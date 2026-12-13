@@ -405,13 +405,20 @@
       "angle": "Scheduling, scaling, and self-healing at scale",
       "sent_at": "2026-12-11",
       "email_number": 58
+    },
+    {
+      "topic": "Event Streaming Platform (Kafka)",
+      "tier": 2,
+      "angle": "Durable, ordered, high-throughput log at scale",
+      "sent_at": "2026-12-13",
+      "email_number": 59
     }
   ],
   "stats": {
-    "total_sent": 58,
+    "total_sent": 59,
     "tier_counts": {
       "1": 28,
-      "2": 30,
+      "2": 31,
       "3": 0,
       "4": 0
     }
