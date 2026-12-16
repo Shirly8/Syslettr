@@ -412,13 +412,20 @@
       "angle": "Durable, ordered, high-throughput log at scale",
       "sent_at": "2026-12-13",
       "email_number": 59
+    },
+    {
+      "topic": "Data Lake",
+      "tier": 2,
+      "angle": "Ingestion, storage layers, and query patterns",
+      "sent_at": "2026-12-16",
+      "email_number": 60
     }
   ],
   "stats": {
-    "total_sent": 59,
+    "total_sent": 60,
     "tier_counts": {
       "1": 28,
-      "2": 31,
+      "2": 32,
       "3": 0,
       "4": 0
     }
