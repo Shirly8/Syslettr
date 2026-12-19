@@ -419,13 +419,20 @@
       "angle": "Ingestion, storage layers, and query patterns",
       "sent_at": "2026-12-16",
       "email_number": 60
+    },
+    {
+      "topic": "ETL Pipeline",
+      "tier": 2,
+      "angle": "Fault-tolerant batch and stream ingestion at scale",
+      "sent_at": "2026-12-19",
+      "email_number": 61
     }
   ],
   "stats": {
-    "total_sent": 60,
+    "total_sent": 61,
     "tier_counts": {
       "1": 28,
-      "2": 32,
+      "2": 33,
       "3": 0,
       "4": 0
     }
